@@ -1,2 +1,18 @@
 # Intel-ARC-A770-GeiTaAi-Test
-personal test report
+## 1. Hardware & Software
+**CPU**: Intel 270K Plus  
+**GPU**: Intel ARC A770 16g  
+**RAM**: 64G  
+**OS**: Windows 11  
+**Driver**: 
+
+## 2. Test Table
+
+|Index| Repository Link                                                   | FPS         | Visual Bug | Test Date |Comments |
+|:--- | :---                                                              |    :----:   |    :---:   |   :---:   |   :---: |
+|1    | Oguzhan's Darner-XeSS-B580-rel17k                                 | < 10 fps    |            |           |         |
+|2    | https://github.com/intelarc/MEOWPC-X-VIctory-Intel-Arc-A750-A580  |             |            |           |         |
+|3    | https://git.gtahub.st/BuxtonBolte/larp-battlemage                 | not test    |            |           |         |
+|4    | https://github.com/larpcity/larp/releases#release-v1.3.1-arc-rc.4 | not test    |            |           |         |
+|5    | https://github.com/Stillrain001/Arctory-Xe                        | not test    |            |           |         |
+|6    | https://git.gtahub.st/cuddlyblanket/larp-frontier                 | not test    |            |           |         |
