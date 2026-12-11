@@ -16,3 +16,4 @@
 |4    | https://github.com/larpcity/larp/releases#release-v1.3.1-arc-rc.4 | not test    |            |           |         |
 |5    | https://github.com/Stillrain001/Arctory-Xe                        | not test    |            |           |         |
 |6    | https://git.gtahub.st/cuddlyblanket/larp-frontier                 | not test    |            |           |         |
+|7    | https://github.com/trinZee/larp_intel                             | not test    |            |           |         |
