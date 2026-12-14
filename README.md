@@ -17,3 +17,4 @@
 |5    | https://github.com/Stillrain001/Arctory-Xe                        | not test    |            |           |         |
 |6    | https://git.gtahub.st/cuddlyblanket/larp-frontier                 | not test    |            |           |         |
 |7    | https://github.com/trinZee/larp_intel                             | not test    |            |           |         |
+|8    | https://git.gtahub.st/ArcVI/larp-on-arc                           | not test    |            |           |         |
