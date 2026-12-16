@@ -19,3 +19,4 @@
 |7    | https://github.com/trinZee/larp_intel                             | not test    |            |           |         |
 |8    | https://git.gtahub.st/ArcVI/larp-on-arc                           | not test    |            |           |         |
 |9    | https://github.com/Negraummm/INTEL-LARP                           | not test    |            |           |         |
+|10   | https://git.gtahub.st/Ritchietos/larc-linux                       | not test    |            |           |         |
