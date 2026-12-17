@@ -8,8 +8,6 @@
 
 ## 2. Test Table
 
-https://github.com/Piscar1/larp-neo4-arc-zen3
-
 |Index| Repository Link                                                   | FPS                      | Visual Bug | Test Date | Version                     | Comments|
 |:--- | :---                                                              |    :----:                |    :---:   |   :---:   |   :---:                     |   :---: |
 |1    | Oguzhan's Darner-XeSS-B580-rel17k                                 | < 10 fps                 |            |           |                             |         |
